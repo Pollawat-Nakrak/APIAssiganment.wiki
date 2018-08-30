@@ -20,6 +20,8 @@ Most commonly is Restful and SOAP But in this Project we use Restful
 Required for Develop
 1. spring tool suite (https://spring.io/tools)
 2. GIT 
+3. Postman (For Test API)
+
 
 Step how to set up API
 
@@ -29,3 +31,18 @@ Step how to set up API
 
 ![](https://www.picz.in.th/images/2018/08/30/f91KWD.png)
 
+2. Create a Controller
+
+![](https://www.picz.in.th/images/2018/08/30/f9gkyD.png)
+
+![](https://www.picz.in.th/images/2018/08/30/f9g1Bf.png)
+
+3. Create Service
+
+![](https://www.picz.in.th/images/2018/08/30/f9gic8.png)
+
+![](https://www.picz.in.th/images/2018/08/30/f9gUTu.png)
+
+4. Edit Class Main for Run Project
+
+![](https://www.picz.in.th/images/2018/08/30/f9g8Hg.png)
