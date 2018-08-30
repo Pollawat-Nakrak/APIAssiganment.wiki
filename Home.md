@@ -25,7 +25,7 @@ Step how to set up API
 
 1. Create Modal (Objects)
 
-![](<img src="https://www.picz.in.th/images/2018/08/30/f992uZ.png" alt="f992uZ.png" border="0" />)
+![](https://www.picz.in.th/image/f992uZ)
 
 
 
