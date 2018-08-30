@@ -1,0 +1,31 @@
+### API Document
+
+This is Section 3 : API assignment
+The user must be able to :
+1. View all items in the list
+2. View a single task in the list
+3. Add a task to the list
+4. Edit existing task
+5. Set the task status
+6. Delete a task from the list
+
+What is API ?
+
+API = Application Programming Interface
+Allows software programs to communicate with each other.
+
+Web APIs
+Most commonly is Restful and SOAP But in this Project we use Restful
+
+Required for Develop
+1. spring tool suite (https://spring.io/tools)
+2. GIT 
+
+Step how to set up API
+
+1. Create Modal (Objects)
+
+[url=https://www.picz.in.th/image/f992uZ][img]https://www.picz.in.th/images/2018/08/30/f992uZ.png[/img][/url]
+
+
+
